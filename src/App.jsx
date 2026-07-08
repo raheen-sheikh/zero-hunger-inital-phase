@@ -1,11 +1,7 @@
 // Zero Hunger — Fixed Version (All Errors Corrected + Analytics Working)
 // npm install @supabase/supabase-js
 import { useState, useEffect, useRef, useCallback } from "react";
-import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
-
-const SUPABASE_URL = "https://hvwfnpmeaxwbkxyighij.supabase.co";
-const SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imh2d2ZucG1lYXh3Ymt4eWlnaGlqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzcwMDgwMzQsImV4cCI6MjA5MjU4NDAzNH0.7s79yiUDLIv5yvx1jJ9dhTqV8CzPU3ipnCOPAATGMcs";
-const sb = createClient(SUPABASE_URL, SUPABASE_KEY);
+import { sb } from "./lib/supabase";
 
 // ── Helpers ──────────────────────────────────
 function getExpiry(exp) {
